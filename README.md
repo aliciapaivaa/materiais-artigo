@@ -18,7 +18,7 @@ Todos os materiais foram disponibilizados de forma anonima.
   `results/resultados Pos-entrevista.pdf`,
   `results/resultados Pos-entrevista.csv`
  -->
-### 📄 Documentação e Resultados
+### Documentação e Resultados
 
 Os arquivos de documentação e resultados estão organizados em pastas compactadas (`.zip`). Após extraí-las, você encontrará:
 
@@ -37,5 +37,5 @@ Os arquivos de documentação e resultados estão organizados em pastas compacta
     - `results/resultados Pos-entrevista.pdf`  
     - `results/resultados Pos-entrevista.csv`
 
-> ⚠️ Observação: Certifique-se de extrair os arquivos `.zip` antes de acessar os documentos e resultados.
+> Observação: Certifique-se de extrair os arquivos `.zip` antes de acessar os documentos e resultados.
 
